@@ -1,14 +1,40 @@
-# CareerPath Planner
+## HireReady
 
-A modern career-planning platform for university students that generates personalized internship & job application calendars based on career goals, skills, and university year.
+HireReady is a web platform for coding interview preparation. It brings curated problems, progress tracking and friendly competition into one place.
+
+## DEMO
+
+https://github.com/user-attachments/assets/4c969874-c84e-4931-8c39-ba8fb0bc4d42
 
 ## 🚀 Features
 
-- **Multi-step Onboarding**: Beautiful animated flow for career stream, skills, year, and target tiers
-- **Career Intelligence Engine**: Skill matching, readiness scoring, and year-based filtering
-- **Application Calendar**: Timeline view with preparation, application, and interview phases
-- **Company Tiering**: Organized by Tier 1 (FAANG), Tier 2 (Unicorns), Tier 3 (Mid-size)
-- **Stunning Dashboard**: Readiness score, company cards, calendar visualization, skill gaps
+### Practice
+
+Curated DSA and competitive programming problems, each linked to LeetCode
+Search by title, description or topic
+Filter by difficulty (Easy, Medium, Hard) and by topic, such as Arrays, Graphs, Dynamic Programming and Trees
+Mark problems as solved and bookmark them for later
+
+### Progress
+
+Total problems solved, broken down by difficulty
+Difficulty distribution chart
+Searchable list of solved questions
+
+### Leaderboard
+
+Global and friends rankings
+Search for users and add them as friends
+
+### Profile
+
+Friends, followers, problems solved and global rank
+Activity status and account details
+
+### Also included
+
+Google sign-in
+Built-in feedback form with an optional rating
 
 ## 🛠️ Tech Stack
 
