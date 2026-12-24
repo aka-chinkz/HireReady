@@ -2,7 +2,7 @@
 
 HireReady is a web platform for coding interview preparation. It brings curated problems, progress tracking and friendly competition into one place.
 
-## DEMO
+## Preview
 
 https://github.com/user-attachments/assets/4c969874-c84e-4931-8c39-ba8fb0bc4d42
 
