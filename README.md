@@ -154,7 +154,5 @@ career-path-planner/
 - **Mobile-First**: Responsive design
 - **Glassmorphism**: Modern card designs
 
-## 📝 License
 
-MIT
 
